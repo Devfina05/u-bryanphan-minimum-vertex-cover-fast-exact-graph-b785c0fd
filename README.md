@@ -45,3 +45,5 @@ solved exactly by the cheapest applicable route:
 ## License
 
 MIT (see `LICENSE`).
+
+Verified against the public examples and brute force as described above.
